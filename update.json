@@ -1,9 +1,9 @@
 {
-  "versionCode": 80,
-  "versionName": "2.1.57",
-  "apkUrl": "https://aka.doubaocdn.com/s/CERBfTJ3uU",
-  "size": 419560,
-  "sha256": "4cc2248d4c852636eb12e6b47085ba289bed78bdc45ef4f323c11f41ea098d88",
-  "notes": "体积优化版：R8 裁剪 ZXing 未使用类并去除调试信息，APK 由 669416 字节降至 419560 字节，功能保持不变",
+  "versionCode": 81,
+  "versionName": "2.1.58",
+  "apkUrl": "https://aka.doubaocdn.com/s/Rtk9lFJcLZ",
+  "size": 423656,
+  "sha256": "f44249c4b98ec56dc6a1f11558237b002c0abbdf52955c8764f5fa401fb05f6f",
+  "notes": "新增签到记录、首页隐藏已浏览帖子、复制帖子标题和正文；签到记录覆盖手动方案、签到工具和定时任务，最多保留 30 次",
   "updated": "2026-12-07"
 }
