@@ -1,9 +1,9 @@
 {
-  "versionCode": 77,
-  "versionName": "2.1.54",
-  "apkUrl": "https://aka.doubaocdn.com/s/XgjpJ2Bg0v",
-  "size": 665320,
-  "sha256": "39ae11b601db26299c627c64d4788743d14505fd22a49753b969b20a8be5c70b",
-  "notes": "新增每日定时签到，可设置时间后台自动执行；首页签到方案新增云原神、云绝区零云游戏签到；定时任务只跑签到，不自动发帖评论",
+  "versionCode": 78,
+  "versionName": "2.1.55",
+  "apkUrl": "https://aka.doubaocdn.com/s/5wbqhqQYqo",
+  "size": 669416,
+  "sha256": "6478969effe21e2718c949093618db2692f8c7653d4037bcd4062a6d8727f9c4",
+  "notes": "新增关闭电池优化入口：设置页和定时签到卡片均可直接跳转系统设置，减少后台签到被系统限制",
   "updated": "2026-12-07"
 }
