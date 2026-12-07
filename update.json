@@ -1,9 +1,9 @@
 {
-  "versionCode": 81,
-  "versionName": "2.1.58",
-  "apkUrl": "https://aka.doubaocdn.com/s/Rtk9lFJcLZ",
+  "versionCode": 82,
+  "versionName": "2.1.59",
+  "apkUrl": "https://aka.doubaocdn.com/s/CU2mBJ9KlZ",
   "size": 423656,
-  "sha256": "f44249c4b98ec56dc6a1f11558237b002c0abbdf52955c8764f5fa401fb05f6f",
-  "notes": "新增签到记录、首页隐藏已浏览帖子、复制帖子标题和正文；签到记录覆盖手动方案、签到工具和定时任务，最多保留 30 次",
+  "sha256": "4260f6fee78bb04b4857fde704771244b2c41853b9e45454609520d9522734e8",
+  "notes": "新增首页屏蔽词、稍后读清单、签到记录导出；屏蔽词最多 50 个，按标题和正文过滤，可一键本次显示全部",
   "updated": "2026-12-07"
 }
