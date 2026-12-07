@@ -1,9 +1,9 @@
 {
-  "versionCode": 82,
-  "versionName": "2.1.59",
-  "apkUrl": "https://aka.doubaocdn.com/s/CU2mBJ9KlZ",
-  "size": 423656,
-  "sha256": "4260f6fee78bb04b4857fde704771244b2c41853b9e45454609520d9522734e8",
-  "notes": "新增首页屏蔽词、稍后读清单、签到记录导出；屏蔽词最多 50 个，按标题和正文过滤，可一键本次显示全部",
+  "versionCode": 83,
+  "versionName": "2.1.60",
+  "apkUrl": "https://aka.doubaocdn.com/s/ya4UvZ9LKd",
+  "size": 431848,
+  "sha256": "df5557ee11930dac5bf8d889849f0edcffd6d6d980b6fd5c0c69fa50a3d51778",
+  "notes": "星布谷地新增官方卡池分析：读取公开接口展示当前 6 个卡池、概率、10 抽保底、重复转化、露芽花费与垫抽计算；个人抽卡记录暂无公开链接",
   "updated": "2026-12-07"
 }
