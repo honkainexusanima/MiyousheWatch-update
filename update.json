@@ -1,9 +1,9 @@
 {
-  "versionCode": 79,
-  "versionName": "2.1.56",
-  "apkUrl": "https://aka.doubaocdn.com/s/7VKjDCA77r",
-  "size": 669416,
-  "sha256": "1aab9ce4459adda9f2064595481e9c97129a3d3fb35640709d11a43d6aea44b8",
-  "notes": "签到工具右上角新增签到状态查询与一键执行未完成项：只读查询 9 个社区和 7 个游戏，按结果自动勾选未完成/需验证项执行",
+  "versionCode": 80,
+  "versionName": "2.1.57",
+  "apkUrl": "https://aka.doubaocdn.com/s/CERBfTJ3uU",
+  "size": 419560,
+  "sha256": "4cc2248d4c852636eb12e6b47085ba289bed78bdc45ef4f323c11f41ea098d88",
+  "notes": "体积优化版：R8 裁剪 ZXing 未使用类并去除调试信息，APK 由 669416 字节降至 419560 字节，功能保持不变",
   "updated": "2026-12-07"
 }
