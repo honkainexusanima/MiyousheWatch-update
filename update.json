@@ -1,9 +1,9 @@
 {
-  "versionCode": 75,
-  "versionName": "2.1.52",
-  "apkUrl": "https://aka.doubaocdn.com/s/qKQxnUi0sD",
-  "size": 657128,
-  "sha256": "bd2fabf429f56d170fe78ffa0f306a9b9519cf1051a1685574242689f74ee414",
-  "notes": "新增内存与性能面板、省内存模式与立即释放图片内存；HoYoLab 签到保存上次结果并支持复制；进一步降低图片解码与线程池内存占用",
+  "versionCode": 76,
+  "versionName": "2.1.53",
+  "apkUrl": "https://aka.doubaocdn.com/s/Hri7p5jLbe",
+  "size": 661224,
+  "sha256": "ea6d2677c98b33b254fa8a084d69d504e629a75966302da3ff3da9297e1b5d7b",
+  "notes": "新增浏览历史与无图省流模式；保留内存与性能面板、HoYoLab 签到记录与复制；进一步降低大图加载内存",
   "updated": "2026-12-07"
 }
