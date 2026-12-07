@@ -1,9 +1,9 @@
 {
-  "versionCode": 76,
-  "versionName": "2.1.53",
-  "apkUrl": "https://aka.doubaocdn.com/s/Hri7p5jLbe",
-  "size": 661224,
-  "sha256": "ea6d2677c98b33b254fa8a084d69d504e629a75966302da3ff3da9297e1b5d7b",
-  "notes": "新增浏览历史与无图省流模式；保留内存与性能面板、HoYoLab 签到记录与复制；进一步降低大图加载内存",
+  "versionCode": 77,
+  "versionName": "2.1.54",
+  "apkUrl": "https://aka.doubaocdn.com/s/XgjpJ2Bg0v",
+  "size": 665320,
+  "sha256": "39ae11b601db26299c627c64d4788743d14505fd22a49753b969b20a8be5c70b",
+  "notes": "新增每日定时签到，可设置时间后台自动执行；首页签到方案新增云原神、云绝区零云游戏签到；定时任务只跑签到，不自动发帖评论",
   "updated": "2026-12-07"
 }
