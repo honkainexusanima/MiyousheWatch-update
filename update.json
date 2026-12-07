@@ -1,9 +1,9 @@
 {
-  "versionCode": 74,
-  "versionName": "2.1.51",
-  "apkUrl": "https://aka.doubaocdn.com/s/SKjVKMfgTJ",
+  "versionCode": 75,
+  "versionName": "2.1.52",
+  "apkUrl": "https://aka.doubaocdn.com/s/qKQxnUi0sD",
   "size": 657128,
-  "sha256": "e26881f37e3ff57b5f3679cb95a2131b57ca9f9f7d7c0e11101d3a293e16946b",
-  "notes": "新增 HoYoLab 国际服扩展包与每日签到；进一步压缩运行内存；更新扩展包下载直链",
-  "updated": "2026-12-06"
+  "sha256": "bd2fabf429f56d170fe78ffa0f306a9b9519cf1051a1685574242689f74ee414",
+  "notes": "新增内存与性能面板、省内存模式与立即释放图片内存；HoYoLab 签到保存上次结果并支持复制；进一步降低图片解码与线程池内存占用",
+  "updated": "2026-12-07"
 }
