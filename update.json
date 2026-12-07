@@ -1,9 +1,9 @@
 {
-  "versionCode": 78,
-  "versionName": "2.1.55",
-  "apkUrl": "https://aka.doubaocdn.com/s/5wbqhqQYqo",
+  "versionCode": 79,
+  "versionName": "2.1.56",
+  "apkUrl": "https://aka.doubaocdn.com/s/7VKjDCA77r",
   "size": 669416,
-  "sha256": "6478969effe21e2718c949093618db2692f8c7653d4037bcd4062a6d8727f9c4",
-  "notes": "新增关闭电池优化入口：设置页和定时签到卡片均可直接跳转系统设置，减少后台签到被系统限制",
+  "sha256": "1aab9ce4459adda9f2064595481e9c97129a3d3fb35640709d11a43d6aea44b8",
+  "notes": "签到工具右上角新增签到状态查询与一键执行未完成项：只读查询 9 个社区和 7 个游戏，按结果自动勾选未完成/需验证项执行",
   "updated": "2026-12-07"
 }
