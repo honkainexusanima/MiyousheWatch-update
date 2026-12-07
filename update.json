@@ -1,9 +1,11 @@
 {
-  "versionCode": 84,
-  "versionName": "2.1.61",
-  "apkUrl": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.61/MiyousheWatch-2.1.61-armv7a.apk",
-  "size": 431848,
-  "sha256": "1ad73334a4ad531d10fc757589ecb02cd43a3533ed3feccd38f4adaa653f5532",
-  "notes": "修复应用内更新安装包：下载后复制到应用内部并校验大小/SHA-256，再交给系统安装器；更新清单改用 GitHub Release 稳定直链，避免临时 CDN 过期",
+  "versionCode": 85,
+  "versionName": "2.1.62",
+  "apkUrl": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.62/MiyousheWatch-2.1.62-armv7a.apk",
+  "apkUrlGithub": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.62/MiyousheWatch-2.1.62-armv7a.apk",
+  "apkUrlDoubao": "https://aka.doubaocdn.com/s/1u6cmR9JVh",
+  "size": 435944,
+  "sha256": "ea5a14902411e7e8cfb67b1d3bde71047773e28d8922628283993d893e59a72e",
+  "notes": "更新下载源支持自选豆包或 GitHub；豆包临时链接失效时自动回退 GitHub；继续使用 2.1.61 的内部复制、大小/SHA-256 校验与 ExtFileProvider 安装链路",
   "updated": "2026-12-07"
 }
