@@ -1,11 +1,11 @@
 {
-  "versionCode": 85,
-  "versionName": "2.1.62",
-  "apkUrl": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.62/MiyousheWatch-2.1.62-armv7a.apk",
-  "apkUrlGithub": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.62/MiyousheWatch-2.1.62-armv7a.apk",
-  "apkUrlDoubao": "https://aka.doubaocdn.com/s/1u6cmR9JVh",
+  "versionCode": 86,
+  "versionName": "2.1.63",
+  "apkUrl": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.63/MiyousheWatch-2.1.63-armv7a.apk",
+  "apkUrlGithub": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.63/MiyousheWatch-2.1.63-armv7a.apk",
+  "apkUrlDoubao": "https://aka.doubaocdn.com/s/leP9bVJHjw",
   "size": 435944,
-  "sha256": "ea5a14902411e7e8cfb67b1d3bde71047773e28d8922628283993d893e59a72e",
-  "notes": "更新下载源支持自选豆包或 GitHub；豆包临时链接失效时自动回退 GitHub；继续使用 2.1.61 的内部复制、大小/SHA-256 校验与 ExtFileProvider 安装链路",
-  "updated": "2026-12-07"
+  "sha256": "89d4da0e0b22b5990205311754625a5a17de0247ac922037a95715ef599fde24",
+  "notes": "抽卡链接页新增星布谷地入口，接入官方公开卡池数据链接；星布谷地没有个人抽卡记录公开接口，不生成 authkey 链接",
+  "updated": "2026-12-08"
 }
