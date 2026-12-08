@@ -1,11 +1,11 @@
 {
-  "versionCode": 86,
-  "versionName": "2.1.63",
-  "apkUrl": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.63/MiyousheWatch-2.1.63-armv7a.apk",
-  "apkUrlGithub": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.63/MiyousheWatch-2.1.63-armv7a.apk",
-  "apkUrlDoubao": "https://aka.doubaocdn.com/s/leP9bVJHjw",
-  "size": 435944,
-  "sha256": "89d4da0e0b22b5990205311754625a5a17de0247ac922037a95715ef599fde24",
-  "notes": "抽卡链接页新增星布谷地入口，接入官方公开卡池数据链接；星布谷地没有个人抽卡记录公开接口，不生成 authkey 链接",
+  "versionCode": 90,
+  "versionName": "2.1.67",
+  "apkUrl": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.67/MiyousheWatch-2.1.67-armv7a.apk",
+  "apkUrlGithub": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.67/MiyousheWatch-2.1.67-armv7a.apk",
+  "apkUrlDoubao": "https://aka.doubaocdn.com/s/1f7UqS23j1",
+  "size": 419560,
+  "sha256": "6bef6c024feb39e518e5373effa0312330d541d0bc6bfc0e19a563d32786620a",
+  "notes": "新增反馈助手扩展包：我的 → 功能 → 反馈助手，未安装时下载并校验后安装；首次启动自动创建 root，初始密码 Panda666，可在管理员设置中修改；支持注册、提交反馈、管理员处理和导出。",
   "updated": "2026-12-08"
 }
