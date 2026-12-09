@@ -1,11 +1,11 @@
 {
-  "versionCode": 91,
-  "versionName": "2.1.68",
-  "apkUrl": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.68/MiyousheWatch-2.1.68-armv7a.apk",
-  "apkUrlGithub": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.68/MiyousheWatch-2.1.68-armv7a.apk",
-  "apkUrlDoubao": "https://aka.doubaocdn.com/s/EV86fSQsoE",
+  "versionCode": 92,
+  "versionName": "2.1.69",
+  "apkUrl": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.69/MiyousheWatch-2.1.69-armv7a.apk",
+  "apkUrlGithub": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.69/MiyousheWatch-2.1.69-armv7a.apk",
+  "apkUrlDoubao": "https://aka.doubaocdn.com/s/L6TT2MaMlm",
   "size": 415464,
-  "sha256": "e4dc63fdb0faeb25cc2c99221aa39a6227fe6a69f3fa88a8e4f7a5f65f3a2381",
-  "notes": "移除反馈助手扩展包、主包入口、扩展源码和下载资产；恢复不包含反馈助手的构建，扫码扩展保留。",
+  "sha256": "0543f1a833191e226d2c9a7ea6cd27c659f2edb7c9520538994cc5e171a0f94c",
+  "notes": "扫码助手 1.1：支持其他应用通过 startActivityForResult 外接调用，首次调用按应用授权，可在扫码页授权管理中逐个撤销；每次登录仍需用户确认二维码。",
   "updated": "2026-12-09"
 }
