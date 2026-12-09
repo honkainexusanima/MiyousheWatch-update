@@ -1,11 +1,11 @@
 {
-  "versionCode": 90,
-  "versionName": "2.1.67",
-  "apkUrl": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.67/MiyousheWatch-2.1.67-armv7a.apk",
-  "apkUrlGithub": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.67/MiyousheWatch-2.1.67-armv7a.apk",
-  "apkUrlDoubao": "https://aka.doubaocdn.com/s/1f7UqS23j1",
-  "size": 419560,
-  "sha256": "6bef6c024feb39e518e5373effa0312330d541d0bc6bfc0e19a563d32786620a",
-  "notes": "新增反馈助手扩展包：我的 → 功能 → 反馈助手，未安装时下载并校验后安装；首次启动自动创建 root，初始密码 Panda666，可在管理员设置中修改；支持注册、提交反馈、管理员处理和导出。",
-  "updated": "2026-12-08"
+  "versionCode": 91,
+  "versionName": "2.1.68",
+  "apkUrl": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.68/MiyousheWatch-2.1.68-armv7a.apk",
+  "apkUrlGithub": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.68/MiyousheWatch-2.1.68-armv7a.apk",
+  "apkUrlDoubao": "https://aka.doubaocdn.com/s/EV86fSQsoE",
+  "size": 415464,
+  "sha256": "e4dc63fdb0faeb25cc2c99221aa39a6227fe6a69f3fa88a8e4f7a5f65f3a2381",
+  "notes": "移除反馈助手扩展包、主包入口、扩展源码和下载资产；恢复不包含反馈助手的构建，扫码扩展保留。",
+  "updated": "2026-12-09"
 }
