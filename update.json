@@ -1,11 +1,11 @@
 {
-  "versionCode": 92,
-  "versionName": "2.1.69",
-  "apkUrl": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.69/MiyousheWatch-2.1.69-armv7a.apk",
-  "apkUrlGithub": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.69/MiyousheWatch-2.1.69-armv7a.apk",
-  "apkUrlDoubao": "https://aka.doubaocdn.com/s/5Nb33B0kZf",
-  "size": 415464,
-  "sha256": "dd89226634ad5e2c26d60eb30e6d05661711c050a6c9e6fd6a634e6900f4a0eb",
-  "notes": "扫码助手 1.1：支持其他应用通过 startActivityForResult 外接调用，首次调用按应用授权，可在扫码页授权管理中逐个撤销；每次登录仍需用户确认二维码。",
+  "versionCode": 95,
+  "versionName": "2.1.72",
+  "apkUrl": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.72/MiyousheWatch-2.1.72-armv7a.apk",
+  "apkUrlGithub": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.72/MiyousheWatch-2.1.72-armv7a.apk",
+  "apkUrlDoubao": "https://aka.doubaocdn.com/s/q0CvpgKfwZ",
+  "size": 353955,
+  "sha256": "64092a9ef0fef6c157c9b24e93cf43ad3277d81685c66369237335e7de7e77b2",
+  "notes": "评论区新增热度/最新排序、详细/紧凑两种显示形式，长评论自动折叠，点击头像或昵称可进入用户主页；保留 2.1.71 的包体与运行内存优化。",
   "updated": "2026-12-09"
 }
