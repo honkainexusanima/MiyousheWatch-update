@@ -1,11 +1,11 @@
 {
-  "versionCode": 95,
-  "versionName": "2.1.72",
-  "apkUrl": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.72/MiyousheWatch-2.1.72-armv7a.apk",
-  "apkUrlGithub": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.72/MiyousheWatch-2.1.72-armv7a.apk",
-  "apkUrlDoubao": "https://aka.doubaocdn.com/s/q0CvpgKfwZ",
+  "versionCode": 96,
+  "versionName": "2.1.73",
+  "apkUrl": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.73/MiyousheWatch-2.1.73-armv7a.apk",
+  "apkUrlGithub": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.73/MiyousheWatch-2.1.73-armv7a.apk",
+  "apkUrlDoubao": "https://aka.doubaocdn.com/s/FYDYDgFyfs",
   "size": 353955,
-  "sha256": "64092a9ef0fef6c157c9b24e93cf43ad3277d81685c66369237335e7de7e77b2",
-  "notes": "评论区新增热度/最新排序、详细/紧凑两种显示形式，长评论自动折叠，点击头像或昵称可进入用户主页；保留 2.1.71 的包体与运行内存优化。",
-  "updated": "2026-12-09"
+  "sha256": "6385b92d9b1244781a634f349f7052b045abde90d28bbb4c0da8e79f92c43611",
+  "notes": "签到方案新增失败任务一键重试：有失败项时显示「重试失败任务 x 项」，没有则自动隐藏；重试只执行失败项，避免重复发帖、评论和点赞。",
+  "updated": "2026-12-10"
 }
