@@ -1,11 +1,11 @@
 {
-  "versionCode": 101,
-  "versionName": "2.1.78",
-  "apkUrl": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.78/MiyousheWatch-2.1.78-armv7a.apk",
-  "apkUrlGithub": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.78/MiyousheWatch-2.1.78-armv7a.apk",
-  "apkUrlDoubao": "https://aka.doubaocdn.com/s/iWGeyrI7qt",
-  "size": 358051,
-  "sha256": "1640945f1db325fd5e11c3abeed65874494f8e6541794f122d015e41c298adc3",
-  "notes": "点赞按钮与点赞数不再使用红心，改为「赞 / 已赞」文字，已赞时文字与描边变为强调色，避免误以为已点赞。",
+  "versionCode": 102,
+  "versionName": "2.1.79",
+  "apkUrl": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.79/MiyousheWatch-2.1.79-armv7a.apk",
+  "apkUrlGithub": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.79/MiyousheWatch-2.1.79-armv7a.apk",
+  "apkUrlDoubao": "https://aka.doubaocdn.com/s/l8RQPyDmxQ",
+  "size": 380570,
+  "sha256": "7372ef6c84ba357ef7cbd2274e9945cbd3ea73a7ed5ea1e1158bd21da3f60e86",
+  "notes": "全界面图标改用米游社资源包：导航、顶栏、点赞/评论/收藏/分享、帖子统计、消息分类、勾选与删除按钮均为资源包原始 PNG。",
   "updated": "2026-12-12"
 }
