@@ -1,11 +1,11 @@
 {
-  "versionCode": 97,
-  "versionName": "2.1.74",
-  "apkUrl": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.74/MiyousheWatch-2.1.74-armv7a.apk",
-  "apkUrlGithub": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.74/MiyousheWatch-2.1.74-armv7a.apk",
-  "apkUrlDoubao": "https://aka.doubaocdn.com/s/hYmg5Mi6r4",
+  "versionCode": 98,
+  "versionName": "2.1.75",
+  "apkUrl": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.75/MiyousheWatch-2.1.75-armv7a.apk",
+  "apkUrlGithub": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.75/MiyousheWatch-2.1.75-armv7a.apk",
+  "apkUrlDoubao": "https://aka.doubaocdn.com/s/KjwXwGzUNi",
   "size": 358051,
-  "sha256": "cd1a691f1c8ed85d051af4932a96d6a02920f13d94a14b18af09094ff1552f00",
-  "notes": "社区经验自动发帖/评论正文末尾追加来源说明与开源地址、最新下载直链（链接内插字防拦截）；下载直链自动跟随 update.json 更新。",
+  "sha256": "d1c41a92080f92c7a5f71e00426a87a50a9f26d20498226639aa8401ccaffda2",
+  "notes": "自动发帖/评论落款链接改为逐字打散：删除链接中的文字拆成 8 个单字隔开 https:// 的每个字符；删掉这 8 个字即可还原完整链接。",
   "updated": "2026-12-12"
 }
