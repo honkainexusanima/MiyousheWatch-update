@@ -1,11 +1,11 @@
 {
-  "versionCode": 100,
-  "versionName": "2.1.77",
-  "apkUrl": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.77/MiyousheWatch-2.1.77-armv7a.apk",
-  "apkUrlGithub": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.77/MiyousheWatch-2.1.77-armv7a.apk",
-  "apkUrlDoubao": "https://aka.doubaocdn.com/s/ISE3fVH7IX",
+  "versionCode": 101,
+  "versionName": "2.1.78",
+  "apkUrl": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.78/MiyousheWatch-2.1.78-armv7a.apk",
+  "apkUrlGithub": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.78/MiyousheWatch-2.1.78-armv7a.apk",
+  "apkUrlDoubao": "https://aka.doubaocdn.com/s/iWGeyrI7qt",
   "size": 358051,
-  "sha256": "6e25ce0270487ed81635edfe0dd532e2e751d4f00eb162f8261044894abfde8e",
-  "notes": "社区经验自动发帖/评论的落款改为把八个单字均匀撒在整条链接上，首字紧跟 h 之后，删掉这八个字即还原链接。",
+  "sha256": "1640945f1db325fd5e11c3abeed65874494f8e6541794f122d015e41c298adc3",
+  "notes": "点赞按钮与点赞数不再使用红心，改为「赞 / 已赞」文字，已赞时文字与描边变为强调色，避免误以为已点赞。",
   "updated": "2026-12-12"
 }
