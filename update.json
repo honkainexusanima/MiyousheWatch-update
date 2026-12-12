@@ -1,11 +1,11 @@
 {
-  "versionCode": 103,
-  "versionName": "2.1.80",
-  "apkUrl": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.80/MiyousheWatch-2.1.80-armv7a.apk",
-  "apkUrlGithub": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.80/MiyousheWatch-2.1.80-armv7a.apk",
-  "apkUrlDoubao": "https://aka.doubaocdn.com/s/JxiYvSORHA",
+  "versionCode": 104,
+  "versionName": "2.1.81",
+  "apkUrl": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.81/MiyousheWatch-2.1.81-armv7a.apk",
+  "apkUrlGithub": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.81/MiyousheWatch-2.1.81-armv7a.apk",
+  "apkUrlDoubao": "https://aka.doubaocdn.com/s/QEEQErkC6M",
   "size": 331394,
-  "sha256": "f20f457c4ff4255cb39de5c53440969624613946b7d8e74b9235c4696d112922",
-  "notes": "不减功能瘦身：R8 合并包名与放宽访问限制、裁剪未用成员，图片降采样与调色板压缩，APK 整体 deflate-9 重压缩。380,570 -> 331,394 字节。",
+  "sha256": "bead4d37d68c0dc7720e4808c5d5d5565631ca49294f727015665fde1faecddd",
+  "notes": "图标尺寸整体收小到与正文同高：导航 12dp、顶栏 15dp、点赞/评论/收藏 9dp、评论点赞与列表统计 8dp，并裁掉图标自带透明边。",
   "updated": "2026-12-12"
 }
