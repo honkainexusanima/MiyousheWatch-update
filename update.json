@@ -1,11 +1,11 @@
 {
-  "versionCode": 102,
-  "versionName": "2.1.79",
-  "apkUrl": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.79/MiyousheWatch-2.1.79-armv7a.apk",
-  "apkUrlGithub": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.79/MiyousheWatch-2.1.79-armv7a.apk",
-  "apkUrlDoubao": "https://aka.doubaocdn.com/s/l8RQPyDmxQ",
-  "size": 380570,
-  "sha256": "7372ef6c84ba357ef7cbd2274e9945cbd3ea73a7ed5ea1e1158bd21da3f60e86",
-  "notes": "全界面图标改用米游社资源包：导航、顶栏、点赞/评论/收藏/分享、帖子统计、消息分类、勾选与删除按钮均为资源包原始 PNG。",
+  "versionCode": 103,
+  "versionName": "2.1.80",
+  "apkUrl": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.80/MiyousheWatch-2.1.80-armv7a.apk",
+  "apkUrlGithub": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.80/MiyousheWatch-2.1.80-armv7a.apk",
+  "apkUrlDoubao": "https://aka.doubaocdn.com/s/JxiYvSORHA",
+  "size": 331394,
+  "sha256": "f20f457c4ff4255cb39de5c53440969624613946b7d8e74b9235c4696d112922",
+  "notes": "不减功能瘦身：R8 合并包名与放宽访问限制、裁剪未用成员，图片降采样与调色板压缩，APK 整体 deflate-9 重压缩。380,570 -> 331,394 字节。",
   "updated": "2026-12-12"
 }
