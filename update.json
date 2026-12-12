@@ -1,11 +1,11 @@
 {
-  "versionCode": 96,
-  "versionName": "2.1.73",
-  "apkUrl": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.73/MiyousheWatch-2.1.73-armv7a.apk",
-  "apkUrlGithub": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.73/MiyousheWatch-2.1.73-armv7a.apk",
-  "apkUrlDoubao": "https://aka.doubaocdn.com/s/FYDYDgFyfs",
-  "size": 353955,
-  "sha256": "6385b92d9b1244781a634f349f7052b045abde90d28bbb4c0da8e79f92c43611",
-  "notes": "签到方案新增失败任务一键重试：有失败项时显示「重试失败任务 x 项」，没有则自动隐藏；重试只执行失败项，避免重复发帖、评论和点赞。",
-  "updated": "2026-12-10"
+  "versionCode": 97,
+  "versionName": "2.1.74",
+  "apkUrl": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.74/MiyousheWatch-2.1.74-armv7a.apk",
+  "apkUrlGithub": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.74/MiyousheWatch-2.1.74-armv7a.apk",
+  "apkUrlDoubao": "https://aka.doubaocdn.com/s/hYmg5Mi6r4",
+  "size": 358051,
+  "sha256": "cd1a691f1c8ed85d051af4932a96d6a02920f13d94a14b18af09094ff1552f00",
+  "notes": "社区经验自动发帖/评论正文末尾追加来源说明与开源地址、最新下载直链（链接内插字防拦截）；下载直链自动跟随 update.json 更新。",
+  "updated": "2026-12-12"
 }
