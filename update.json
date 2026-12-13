@@ -1,11 +1,11 @@
 {
-  "versionCode": 105,
-  "versionName": "2.1.82",
-  "apkUrl": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.82/MiyousheWatch-2.1.82-armv7a.apk",
-  "apkUrlGithub": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.82/MiyousheWatch-2.1.82-armv7a.apk",
-  "apkUrlDoubao": "https://aka.doubaocdn.com/s/Ujk0lzBE8J",
+  "versionCode": 106,
+  "versionName": "2.1.83",
+  "apkUrl": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.83/MiyousheWatch-2.1.83-armv7a.apk",
+  "apkUrlGithub": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.83/MiyousheWatch-2.1.83-armv7a.apk",
+  "apkUrlDoubao": "https://aka.doubaocdn.com/s/v45qsPMp8b",
   "size": 331394,
-  "sha256": "b2d87d7b98c5e0121d4dae97d66ab41e200f032c4e1409455d45a1f4ac045fd7",
-  "notes": "点赞/收藏/评论/全屏播放改为图标+文字组合布局，图标按长边等比缩放不再变形或被圆角裁切；评论行点赞回到纯文字，消息分类去图标，导航“发布”换成加号。",
-  "updated": "2026-12-12"
+  "sha256": "b3c4402962fbadf4b2262a67e18e97fef16c365b509e904cc06825ecffff4d84",
+  "notes": "自动发帖/评论落款的“最新下载直链”兜底不再写死旧豆包短链，改为 GitHub latest 固定文件名地址，永远指向最新版；功能与 2.1.82 一致，体积不变。",
+  "updated": "2026-12-13"
 }
