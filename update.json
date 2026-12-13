@@ -1,11 +1,16 @@
 {
-  "versionCode": 106,
-  "versionName": "2.1.83",
-  "apkUrl": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.83/MiyousheWatch-2.1.83-armv7a.apk",
-  "apkUrlGithub": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.83/MiyousheWatch-2.1.83-armv7a.apk",
-  "apkUrlDoubao": "https://aka.doubaocdn.com/s/v45qsPMp8b",
+  "versionCode": 107,
+  "versionName": "2.1.84",
+  "apkUrl": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.84/MiyousheWatch-2.1.84-armv7a.apk",
+  "apkUrlGithub": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.84/MiyousheWatch-2.1.84-armv7a.apk",
+  "apkUrlDoubao": "https://aka.doubaocdn.com/s/shdC27sdhY",
   "size": 331394,
-  "sha256": "b3c4402962fbadf4b2262a67e18e97fef16c365b509e904cc06825ecffff4d84",
-  "notes": "自动发帖/评论落款的“最新下载直链”兜底不再写死旧豆包短链，改为 GitHub latest 固定文件名地址，永远指向最新版；功能与 2.1.82 一致，体积不变。",
+  "sha256": "002e94f6e706627142ebde7d923322b7eb285e0fb7afcc023d4ac50458b50fb0",
+  "scanExtVersionCode": 4,
+  "scanExtVersionName": "1.3",
+  "scanExtUrlDoubao": "https://aka.doubaocdn.com/s/eimL7gZnul",
+  "scanExtSize": 57841,
+  "scanExtSha256": "6733ceb09671c486023ef730199134112bab92a0ffa39c6eb6745fa4b6daf5a8",
+  "notes": "扫码扩展 1.3：预览改取约 720p、整帧失败后扫中央区域、新增补光开关、不支持连续对焦时定时触发对焦、解码加看门狗；界面按屏幕大小缩放，手表保持原样；扫码登录页二维码铺满屏宽并补上 4 模块静区。",
   "updated": "2026-12-13"
 }
