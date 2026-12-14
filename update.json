@@ -1,16 +1,16 @@
 {
-  "versionCode": 107,
-  "versionName": "2.1.84",
-  "apkUrl": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.84/MiyousheWatch-2.1.84-armv7a.apk",
-  "apkUrlGithub": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.84/MiyousheWatch-2.1.84-armv7a.apk",
-  "apkUrlDoubao": "https://aka.doubaocdn.com/s/shdC27sdhY",
+  "versionCode": 108,
+  "versionName": "2.1.85",
+  "apkUrl": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.85/MiyousheWatch-2.1.85-armv7a.apk",
+  "apkUrlGithub": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.85/MiyousheWatch-2.1.85-armv7a.apk",
+  "apkUrlDoubao": "https://aka.doubaocdn.com/s/QS0WFdRgGi",
   "size": 331394,
-  "sha256": "002e94f6e706627142ebde7d923322b7eb285e0fb7afcc023d4ac50458b50fb0",
+  "sha256": "27abd6017af5c6710ad8459241c6f0fce34936e2e3527bef1bdb224d92f135ac",
   "scanExtVersionCode": 4,
   "scanExtVersionName": "1.3",
   "scanExtUrlDoubao": "https://aka.doubaocdn.com/s/eimL7gZnul",
   "scanExtSize": 57841,
   "scanExtSha256": "6733ceb09671c486023ef730199134112bab92a0ffa39c6eb6745fa4b6daf5a8",
-  "notes": "扫码扩展 1.3：预览改取约 720p、整帧失败后扫中央区域、新增补光开关、不支持连续对焦时定时触发对焦、解码加看门狗；界面按屏幕大小缩放，手表保持原样；扫码登录页二维码铺满屏宽并补上 4 模块静区。",
-  "updated": "2026-12-13"
+  "notes": "签到方案页新增「屏幕常亮」开关，开启后停留签到页不自动熄屏，避免一键执行中途被锁屏打断；状态本地保存。",
+  "updated": "2026-12-14"
 }
