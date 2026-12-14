@@ -1,16 +1,16 @@
 {
-  "versionCode": 108,
-  "versionName": "2.1.85",
-  "apkUrl": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.85/MiyousheWatch-2.1.85-armv7a.apk",
-  "apkUrlGithub": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.85/MiyousheWatch-2.1.85-armv7a.apk",
-  "apkUrlDoubao": "https://aka.doubaocdn.com/s/QS0WFdRgGi",
+  "versionCode": 109,
+  "versionName": "2.1.86",
+  "apkUrl": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.86/MiyousheWatch-2.1.86-armv7a.apk",
+  "apkUrlGithub": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.86/MiyousheWatch-2.1.86-armv7a.apk",
+  "apkUrlDoubao": "https://aka.doubaocdn.com/s/xS8fmcgnyV",
   "size": 331394,
-  "sha256": "27abd6017af5c6710ad8459241c6f0fce34936e2e3527bef1bdb224d92f135ac",
+  "sha256": "79678b1748119730c647a8b7210288430ac79342eb9176c1eee1870b3420c5c2",
   "scanExtVersionCode": 4,
   "scanExtVersionName": "1.3",
   "scanExtUrlDoubao": "https://aka.doubaocdn.com/s/eimL7gZnul",
   "scanExtSize": 57841,
   "scanExtSha256": "6733ceb09671c486023ef730199134112bab92a0ffa39c6eb6745fa4b6daf5a8",
-  "notes": "签到方案页新增「屏幕常亮」开关，开启后停留签到页不自动熄屏，避免一键执行中途被锁屏打断；状态本地保存。",
+  "notes": "极验验证窗口改为铺满可用区域，验证图按屏宽显示（手表 150px→216px，每格 50px→72px），内容过高时内部可滚动，按钮与标题固定不被挤掉；格线加亮、字号上调。",
   "updated": "2026-12-14"
 }
