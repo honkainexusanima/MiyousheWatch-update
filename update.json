@@ -12,5 +12,27 @@
   "scanExtSize": 57841,
   "scanExtSha256": "6733ceb09671c486023ef730199134112bab92a0ffa39c6eb6745fa4b6daf5a8",
   "notes": "修复社区签到「2 篇主帖只发出 1 篇」：两篇间隔由 15 秒改为 75 秒（实测服务端发帖冷却 60~90 秒），遇 1028 操作频繁自动等待 60 秒重试（最多 3 次），两篇都发完再统一删除，避免第一篇删掉后只剩一篇、第二篇仍在冷却中被拒；发帖/删帖在 wapi 返回 -100 not login 时回退旧 App 接口；氵帖默认间隔同步改为 75 秒并支持冷却重试。",
-  "updated": "2026-12-19"
+  "updated": "2026-12-19",
+  "desktop": {
+    "versionCode": 117,
+    "versionName": "2.1.94",
+    "windowsUrl": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.94/MiyousheWatch-2.1.94-windows-x64.zip",
+    "windowsSize": 38113363,
+    "windowsSha256": "5d48907d68fe5b3b2c33f8906d1efcf7debe303a0b3bb2ea4b7fd280905d1e65",
+    "debUrl": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.94/MiyousheWatch-desktop-2.1.94-amd64.deb",
+    "debSize": 30965362,
+    "debSha256": "b830ff7d82a848e7b01e047486f23410d2199a666fc165cc8b2966f32f1d5d67",
+    "linuxUrl": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.94/MiyousheWatch-2.1.94-linux-x64.tar.gz",
+    "linuxSize": 33868403,
+    "linuxSha256": "cd29150f73fbb17632554ffd37d54c1907f664c97f8ea9486169438b1d0bc0c2",
+    "jarUrl": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.94/MiyousheWatch-2.1.94.jar",
+    "jarSize": 190762,
+    "jarSha256": "f28e8aa93d9f7530d8360391717f39faa8036b39f996c73260e6dcc88c439ec9",
+    "windowsUrlDoubao": "https://aka.doubaocdn.com/s/jCjwH9kbzE",
+    "debUrlDoubao": "https://aka.doubaocdn.com/s/UXRIzzsVJD",
+    "linuxUrlDoubao": "https://aka.doubaocdn.com/s/68IBNUS7CF",
+    "jarUrlDoubao": "https://aka.doubaocdn.com/s/gvLQ9mHBwP",
+    "notes": "桌面版 2.1.94：新增「检查更新」（我的 → 检查更新，读取本清单，可下载全平台安装包）；修复卡片封面图不显示；与手机端共用 Api/Http/Model 内核。",
+    "updated": "2026-12-19"
+  }
 }
