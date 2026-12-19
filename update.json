@@ -1,16 +1,16 @@
 {
-  "versionCode": 114,
-  "versionName": "2.1.91",
-  "apkUrl": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.91/MiyousheWatch-2.1.91-armv7a.apk",
-  "apkUrlGithub": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.91/MiyousheWatch-2.1.91-armv7a.apk",
-  "apkUrlDoubao": "https://aka.doubaocdn.com/s/UL862MObpO",
+  "versionCode": 115,
+  "versionName": "2.1.92",
+  "apkUrl": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.92/MiyousheWatch-2.1.92-armv7a.apk",
+  "apkUrlGithub": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.92/MiyousheWatch-2.1.92-armv7a.apk",
+  "apkUrlDoubao": "https://aka.doubaocdn.com/s/dm4w2dJpxy",
   "size": 339586,
-  "sha256": "024a6d4aeba282721f8df6fc8f00f7b3496ae4069124b42ab28943a8872d14f8",
+  "sha256": "76bd1bc76133c8b532e1e29d446838233723843a048ad7942768ef046346e438",
   "scanExtVersionCode": 4,
   "scanExtVersionName": "1.3",
   "scanExtUrlDoubao": "https://aka.doubaocdn.com/s/eimL7gZnul",
   "scanExtSize": 57841,
   "scanExtSha256": "6733ceb09671c486023ef730199134112bab92a0ffa39c6eb6745fa4b6daf5a8",
-  "notes": "新增举报与私信。举报：帖子「⋯→举报本帖」、评论「举报」，原因实时拉官方列表，提交走 tipPostReply。私信：我的→私信，会话列表与聊天记录可读（发送接口未接通，页面已标注只读）。",
+  "notes": "帖子详情页紧凑化：赞/收藏/评论与刷新/转发两排按钮高度收到 28/26dp；评论区排序/显示/筛选三排工具栏默认折叠成一行摘要，点「调整」展开，选中后自动折回。",
   "updated": "2026-12-19"
 }
