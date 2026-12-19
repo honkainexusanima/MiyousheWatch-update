@@ -1,16 +1,16 @@
 {
-  "versionCode": 116,
-  "versionName": "2.1.93",
-  "apkUrl": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.93/MiyousheWatch-2.1.93-armv7a.apk",
-  "apkUrlGithub": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.93/MiyousheWatch-2.1.93-armv7a.apk",
-  "apkUrlDoubao": "https://aka.doubaocdn.com/s/D9Kon0WFUy",
+  "versionCode": 117,
+  "versionName": "2.1.94",
+  "apkUrl": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.94/MiyousheWatch-armv7a.apk",
+  "apkUrlGithub": "https://github.com/honkainexusanima/MiyousheWatch/releases/download/v2.1.94/MiyousheWatch-armv7a.apk",
+  "apkUrlDoubao": "https://aka.doubaocdn.com/s/7bQ1HWsILE",
   "size": 339586,
-  "sha256": "33102674dba77b96ccdcfcf2c5c1c483cd44bee41bfec5da1a949ba7dc3db3c5",
+  "sha256": "b98488f018a40ce4b561528f2ddadf2a5cba7ba65b056664ad20c10d73a21cbc",
   "scanExtVersionCode": 4,
   "scanExtVersionName": "1.3",
   "scanExtUrlDoubao": "https://aka.doubaocdn.com/s/eimL7gZnul",
   "scanExtSize": 57841,
   "scanExtSha256": "6733ceb09671c486023ef730199134112bab92a0ffa39c6eb6745fa4b6daf5a8",
-  "notes": "导航「消息」图标右上角新增未读角标（红色 99+ 封顶）；消息页改用新版通知接口，点击回复/获赞/系统通知可直接进入原帖；停用已失效的旧 wapi 通知接口。",
+  "notes": "修复社区签到「2 篇主帖只发出 1 篇」：两篇间隔由 15 秒改为 75 秒（实测服务端发帖冷却 60~90 秒），遇 1028 操作频繁自动等待 60 秒重试（最多 3 次），两篇都发完再统一删除，避免第一篇删掉后只剩一篇、第二篇仍在冷却中被拒；发帖/删帖在 wapi 返回 -100 not login 时回退旧 App 接口；氵帖默认间隔同步改为 75 秒并支持冷却重试。",
   "updated": "2026-12-19"
 }
